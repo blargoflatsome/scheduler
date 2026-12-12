@@ -65,3 +65,7 @@ Anyone who knows the topic name can read the alerts, so keep it random.
 | API | `server/api/schedule/` |
 | Storage, links, alerts | `server/utils/schedule.ts` |
 | Colours | `app/assets/css/main.css` |
+
+## License
+
+[MIT](LICENSE)
