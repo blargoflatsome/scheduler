@@ -1,0 +1,161 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+	--color-slatePrimary-50: #ead9d9;
+	--color-slatePrimary-100: #d6b4b4;
+	--color-slatePrimary-200: #c28f8f;
+	--color-slatePrimary-300: #a75e5d;
+	--color-slatePrimary-400: #8c2d2c;
+	--color-slatePrimary-500: #7395ae; /* deliberately the link blue, not part of the red scale */
+	--color-slatePrimary-600: #540504;
+	--color-slatePrimary-700: #3c0403;
+	--color-slatePrimary-800: #240202;
+	--color-slatePrimary-900: #120101;
+	--color-slatePrimary-950: #090000;
+
+	--color-slateSecondary-50: #e9e3da;
+	--color-slateSecondary-100: #d4c8b6;
+	--color-slateSecondary-200: #bfad92;
+	--color-slateSecondary-300: #a38861;
+	--color-slateSecondary-400: #876431;
+	--color-slateSecondary-500: #8c2d2c; /* deliberately the red accent */
+	--color-slateSecondary-600: #4f3309;
+	--color-slateSecondary-700: #392406;
+	--color-slateSecondary-800: #221503;
+	--color-slateSecondary-900: #110a01;
+	--color-slateSecondary-950: #090501;
+
+	--color-slateSuccess-50: #d9e8e3;
+	--color-slateSuccess-100: #b4d2c8;
+	--color-slateSuccess-200: #8ebcac;
+	--color-slateSuccess-300: #5c9e88;
+	--color-slateSuccess-400: #2a8163;
+	--color-slateSuccess-500: #056b48;
+	--color-slateSuccess-600: #034a32;
+	--color-slateSuccess-700: #023524;
+	--color-slateSuccess-800: #012015;
+	--color-slateSuccess-900: #00100a;
+	--color-slateSuccess-950: #000805;
+
+	--color-slateInfo-50: #d9e3f1;
+	--color-slateInfo-100: #b4c7e4;
+	--color-slateInfo-200: #8fabd6;
+	--color-slateInfo-300: #5d86c5;
+	--color-slateInfo-400: #2c61b3;
+	--color-slateInfo-500: #0746a6;
+	--color-slateInfo-600: #043174;
+	--color-slateInfo-700: #032353;
+	--color-slateInfo-800: #021531;
+	--color-slateInfo-900: #010a18;
+	--color-slateInfo-950: #00050d;
+
+	--color-slateWarning-50: #fcf3d8;
+	--color-slateWarning-100: #fae7b2;
+	--color-slateWarning-200: #f8db8c;
+	--color-slateWarning-300: #f5cc59;
+	--color-slateWarning-400: #f2bc26;
+	--color-slateWarning-500: #f0b100;
+	--color-slateWarning-600: #a87b00;
+	--color-slateWarning-700: #785800;
+	--color-slateWarning-800: #483500;
+	--color-slateWarning-900: #241a00;
+	--color-slateWarning-950: #130e00;
+
+	--color-slateError-50: #fbe3e2;
+	--color-slateError-100: #f8c7c5;
+	--color-slateError-200: #f5aba8;
+	--color-slateError-300: #f08681;
+	--color-slateError-400: #ec605a;
+	--color-slateError-500: #e9453e;
+	--color-slateError-600: #a3302b;
+	--color-slateError-700: #74221f;
+	--color-slateError-800: #451412;
+	--color-slateError-900: #220a09;
+	--color-slateError-950: #120504;
+
+	--color-slateNeutral-50: #eef0f4;
+	--color-slateNeutral-100: #dde2ea;
+	--color-slateNeutral-200: #cdd4df;
+	--color-slateNeutral-300: #b6c1d1;
+	--color-slateNeutral-400: #a0afc3;
+	--color-slateNeutral-500: #90a1b9;
+	--color-slateNeutral-600: #647081;
+	--color-slateNeutral-700: #48505c;
+	--color-slateNeutral-800: #2b3037;
+	--color-slateNeutral-900: #15181b;
+	--color-slateNeutral-950: #0b0c0e;
+}
+
+:root {
+	--ui-primary: var(--ui-color-primary-500);
+	--ui-secondary: var(--ui-color-secondary-500);
+	--ui-success: var(--ui-color-success-500);
+	--ui-info: var(--ui-color-info-500);
+	--ui-warning: var(--ui-color-warning-500);
+	--ui-error: var(--ui-color-error-500);
+	--ui-neutral: var(--ui-color-neutral-200);
+
+	/* The site is always dark: no light mode, so these are the only surface and text colours */
+	--ui-text: var(--color-gray-light);
+	--ui-text-dimmed: var(--color-gray-base);
+	--ui-text-muted: var(--color-gray-medium);
+	--ui-text-toned: var(--color-gray-light);
+	--ui-text-highlighted: var(--color-white);
+	--ui-text-inverted: var(--color-white);
+
+	--ui-bg-muted: var(--color-gray-darkest);
+	--ui-bg-elevated: var(--color-gray-darker);
+	--ui-bg-accented: var(--color-gray-darker);
+	--ui-bg-inverted: var(--color-white);
+
+	--ui-border: var(--color-gray-darker);
+	--ui-border-muted: var(--color-gray-darkest);
+	--ui-border-accented: var(--color-gray-dark);
+	--ui-border-inverted: var(--color-white);
+
+  --ui-header-height: auto;
+
+  --color-gray-darkest: #2a2a2a;
+  --color-gray-darker:  #4d4d4d;
+  --color-gray-dark:    #6c6c6c;
+  --color-gray-base:    #767676;
+  --color-gray-medium:  #a3a3a3;
+  --color-gray-light:   #d5d5d5;
+  --color-gray-lighter:#f3f3f3;
+  --color-gray-lightest:#fafafa;
+  --color-action-light: #7395ae;
+  --color-action-dark:  #557a95;
+  --color-accent-darkest:#370617;
+  --color-accent-dark:  #6A040F;
+  --color-accent-base:  #6A040F;
+  --color-accent-light: #D00000;
+  --color-accent-lighter:#9D0208;
+  --color-accent-fade:  #d48e8f40;
+
+  --ui-bg: var(--color-black);
+}
+
+@layer base {
+  body { color: var(--color-gray-light); }
+  a { color: var(--color-action-dark); font-weight: 700; }
+  a:hover { color: var(--color-action-light); }
+  h1, h2, h3 { font-weight: 700; margin-block: 1rem; }
+  h1 { font-size: 2.25rem; color: var(--color-gray-lighter); }
+  h2 { font-size: 1.5rem; color: var(--color-gray-lighter); }
+  h3 { font-size: 1.25rem; }
+  p { line-height: 1.625; margin-block: 0.75rem; }
+  strong { color: var(--color-white); }
+}
+
+/* Party Finder (/schedule): opaque gray cards so the forms are easy to read over the skull background */
+.pf {
+  /* the default red is too dark to read on the gray cards */
+  --ui-error: var(--ui-color-error-300);
+}
+.pf .bg-default {
+  background: var(--color-gray-darkest);
+}
+.pf :is(input, textarea).bg-default {
+  background: var(--color-black);
+}
