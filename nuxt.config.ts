@@ -1,6 +1,8 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
   compatibilityDate: '2025-07-15',
+  // Claude's worktrees have their own node_modules; watching those can use gigabytes of memory in dev.
+  ignore: ['.claude'],
   modules: ['@nuxt/eslint', '@nuxt/ui'],
   css: ['@/assets/css/main.css'],
   ui: {
